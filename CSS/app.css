@@ -1,0 +1,16 @@
+.container {
+  background-color: #f0e68c;
+  padding: 20px;
+  border-radius: 10px;
+  text-align: center;
+}
+
+.title {
+  color: #8b0000;
+  font-size: 24px;
+}
+
+.text {
+  font-size: 18px;
+  color: #333;
+}

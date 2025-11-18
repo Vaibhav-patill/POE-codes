@@ -1,0 +1,4 @@
+Hello, this is the first line.
+This is the second line.
+Writing data using writable streams in Node.js.
+Stream ended successfully.
