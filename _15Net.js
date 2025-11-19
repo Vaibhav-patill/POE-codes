@@ -10,6 +10,8 @@ const server = net.createServer((socket) => {
 
     // 3. socket.end() – Close connection
     socket.end("Goodbye from server!\n");
+
+    socket.on("error", (err) => {});
 });
 
 // 4. server.listen() – Start server
